@@ -19,9 +19,7 @@ for i in password:
   for g in num:
     if i == g:
       score += 1
-   for f in spec:
-     if i == f:
-      score += 1
+
 
 
 if score < 4:
